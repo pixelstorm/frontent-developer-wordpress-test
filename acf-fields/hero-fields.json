@@ -1,0 +1,78 @@
+{
+  "key": "group_hero_section",
+  "title": "Hero Section Fields",
+  "fields": [
+    {
+      "key": "field_hero_background_image",
+      "label": "Hero Background Image",
+      "name": "hero_background_image",
+      "type": "image",
+      "instructions": "Upload a background image for the hero section (recommended size: 1920x1080px)",
+      "required": 0,
+      "return_format": "array",
+      "preview_size": "medium",
+      "library": "all"
+    },
+    {
+      "key": "field_hero_heading",
+      "label": "Hero Heading",
+      "name": "hero_heading",
+      "type": "text",
+      "instructions": "Enter the main heading for the hero section",
+      "required": 0,
+      "default_value": "Welcome to Our Site",
+      "placeholder": "Enter heading text",
+      "maxlength": 100
+    },
+    {
+      "key": "field_hero_subheading",
+      "label": "Hero Subheading",
+      "name": "hero_subheading",
+      "type": "textarea",
+      "instructions": "Enter the subheading or description",
+      "required": 0,
+      "default_value": "",
+      "placeholder": "Enter subheading text",
+      "maxlength": 250,
+      "rows": 3
+    },
+    {
+      "key": "field_hero_cta_text",
+      "label": "CTA Button Text",
+      "name": "hero_cta_text",
+      "type": "text",
+      "instructions": "Enter the call-to-action button text",
+      "required": 0,
+      "default_value": "Learn More",
+      "placeholder": "Button text",
+      "maxlength": 30
+    },
+    {
+      "key": "field_hero_cta_link",
+      "label": "CTA Button Link",
+      "name": "hero_cta_link",
+      "type": "url",
+      "instructions": "Enter the URL for the call-to-action button",
+      "required": 0,
+      "default_value": "",
+      "placeholder": "https://example.com"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_template",
+        "operator": "==",
+        "value": "page-templates/template-with-hero.php"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "Fields for the hero section on pages using the Hero template"
+}

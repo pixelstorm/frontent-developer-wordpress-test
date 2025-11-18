@@ -1,0 +1,85 @@
+/**
+ * Feature Card Block Styles
+ *
+ * TASK 4: Complete the block styling
+ *
+ * Requirements:
+ * - Style the feature card with a clean, modern design
+ * - Use Tailwind's @apply directive to blend SCSS and Tailwind
+ * - Make it responsive
+ * - Add hover effects
+ * - Use proper spacing and typography
+ */
+
+.feature-card {
+  // TODO: Add your styles here
+  // Example structure to get you started:
+
+  // &__inner {
+  //   @apply p-6 bg-white rounded-lg shadow-md;
+  //   transition: all 0.3s ease;
+  //
+  //   &:hover {
+  //     @apply shadow-xl;
+  //     transform: translateY(-4px);
+  //   }
+  // }
+
+  // &__icon-wrapper {
+  //   @apply mb-4;
+  // }
+
+  // &__icon {
+  //   @apply w-16 h-16 object-contain;
+  // }
+
+  // &__title {
+  //   @apply text-2xl font-bold mb-2;
+  // }
+
+  // &__description {
+  //   @apply text-gray-600;
+  // }
+
+  // Add your own styles or modify the above
+  padding: 1rem;
+
+  &__inner {
+    border: 2px dashed #ccc;
+    padding: 2rem;
+    text-align: center;
+  }
+
+  &__placeholder-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+  }
+
+  &__title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+  }
+
+  &__description {
+    color: #666;
+  }
+}
+
+// Editor-specific styles
+.editor-styles-wrapper {
+  .feature-card {
+    &__icon-button {
+      display: block;
+      margin: 0 auto 1rem;
+      padding: 1rem;
+      border: 2px dashed #ccc;
+      background: transparent;
+      cursor: pointer;
+
+      &:hover {
+        border-color: #999;
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+// Editor Styles
+// Styles for the Gutenberg block editor
+
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@import 'abstracts/variables';
+
+// Editor-specific styles
+.editor-styles-wrapper {
+  font-family: $font-primary;
+
+  .block-editor-block-list__layout {
+    padding: 1rem;
+  }
+}

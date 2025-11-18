@@ -1,0 +1,36 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "frontend-test/feature-card",
+  "version": "1.0.0",
+  "title": "Feature Card",
+  "category": "common",
+  "icon": "star-filled",
+  "description": "A feature card block with icon, title, and description",
+  "keywords": ["feature", "card", "icon"],
+  "textdomain": "frontend-test",
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "Feature Title"
+    },
+    "description": {
+      "type": "string",
+      "default": "Feature description goes here"
+    },
+    "iconUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "iconId": {
+      "type": "number"
+    }
+  },
+  "supports": {
+    "align": ["wide", "full"],
+    "html": false
+  },
+  "editorScript": "file:./edit.js",
+  "script": "file:./view.js",
+  "style": "file:./style.css"
+}

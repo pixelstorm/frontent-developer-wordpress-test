@@ -1,0 +1,34 @@
+// Hero Section Styles
+// TASK 3: Complete the hero section styling
+
+.hero-section {
+  // TODO: Add your SCSS here
+  // Requirements:
+  // - Make it full viewport height
+  // - Add background image with cover
+  // - Add dark overlay using SCSS (use the overlay mixin or create your own)
+  // - Center content vertically and horizontally
+  // - Use SCSS nesting for child elements
+  // - Use variables from _variables.scss
+  // - Make it responsive
+
+  // Example structure (you can modify):
+  // position: relative;
+  // min-height: 100vh;
+  // background-size: cover;
+  // background-position: center;
+
+  // &__overlay {
+  //   // Add overlay styles
+  // }
+
+  // &__content {
+  //   // Add content wrapper styles
+  // }
+
+  // &__heading {
+  //   // Add heading styles
+  // }
+
+  // Add more nested selectors as needed
+}
